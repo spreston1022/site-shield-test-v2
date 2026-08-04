@@ -21,6 +21,11 @@ result.
 You can start editing the API by modifying `config/routes.oas.json`. The dev
 server will automatically reload the API with your changes.
 
+## Debugging
+
+To set breakpoints and attach a debugger to your local gateway, see the
+[debugging guide](https://zuplo.com/docs/articles/local-development-debugging).
+
 ## Learn More
 
 To learn more about Zuplo, you can visit the

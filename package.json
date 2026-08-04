@@ -9,10 +9,14 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@zuplo/otel": "^6",
     "zuplo": "^6"
   },
   "devDependencies": {
     "@types/node": "^22",
     "typescript": "^5"
-  }
+  },
+  "workspaces": [
+    "docs"
+  ]
 }

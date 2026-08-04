@@ -1,4 +1,5 @@
 .zuplo/
+.zuplo-local/
 .cache/
 dist/
 node_modules/
