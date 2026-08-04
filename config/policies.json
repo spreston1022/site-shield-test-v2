@@ -1,3 +1,20 @@
 {
-  "policies": []
+  "policies": [
+    {
+      "name": "site-shield-ab-split",
+      "policyType": "traffic-splitting-inbound",
+      "handler": {
+        "export": "TrafficSplittingInboundPolicy",
+        "module": "$import(@zuplo/runtime)",
+        "options": {
+          "basePaths": [
+            { "url": "https://echo.zuplo.io", "weight": 1 },
+            { "url": "https://shield.mourinho-2028.com/leg-2", "weight": 1 }
+          ],
+          "customOutputProperty": "trafficSplitting.basePath",
+          "logSelection": true
+        }
+      }
+    }
+  ]
 }

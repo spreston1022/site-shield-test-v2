@@ -45,6 +45,29 @@
         },
         "operationId": "echo-post"
       }
+    },
+    "/site-shield": {
+      "x-zuplo-path": {
+        "pathMode": "open-api"
+      },
+      "get": {
+        "summary": "Site Shield A/B Test",
+        "description": "Splits traffic 50/50 between the echo endpoint and shield.mourinho-2028.com/leg-2.",
+        "x-zuplo-route": {
+          "corsPolicy": "none",
+          "handler": {
+            "export": "urlRewriteHandler",
+            "module": "$import(@zuplo/runtime)",
+            "options": {
+              "rewritePattern": "${context.custom.trafficSplitting.basePath}"
+            }
+          },
+          "policies": {
+            "inbound": ["site-shield-ab-split"]
+          }
+        },
+        "operationId": "site-shield-get"
+      }
     }
   }
 }
